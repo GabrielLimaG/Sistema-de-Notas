@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Gabriel de Lima Gonçalves">
+    <title>Desafio-HTML</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" de></script>
+</head>
+<body>
+    <div id="container">
+        <header>
+            <ul id="bolls">
+                <li class="boll"></li>
+                <li class="boll"></li>
+                <li class="boll"></li>
+            </ul>
+            <ul id="linhas">
+                <li class="linha"></li>
+                <li class="linha"></li>
+                <li class="linha"></li>
+            </ul>
+        </header>
+        <main>
+            <h1>LANÇAMENTO DE NOTAS</h1>
+            <section id="disciplina">
+                <p>Selecione a disciplina</p>
+                <select id="select-disci" name="select-disci">
+                    <option value="IA"> Introdução à informática</option>
+                    <option value="LP">Linguagens de Programação</option>
+                    <option value="PC">Programação de Computadores</option>
+                  </select>
+            </section>
+            <section id="table">
+                <p class="aviso">A média será calculada e não permiti a inserção de valores.</p>
+                <p class="aviso">A cada 3 faltas é descontado 0,5 pontos.</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nome do aluno</th>
+                            <th class="notas">Prova 1</th>
+                            <th class="notas">Prova 2</th>
+                            <th class="notas">Exame</th>
+                            <th class="notas">Média</th>
+                            <th class="notas">Faltas</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="name">Joana da Silva</td>
+                            <td class="inp nota1"><input type="number" min="0" max="10"></td>
+                            <td class="inp nota2"><input type="number" min="0" max="10"></td>
+                            <td class="inp exame"><input type="number" min="0" max="10"></td>
+                            <td class="inp media"><input type="number" min="0" max="10" readonly></td>
+                            <td class="inp faltas"><input type="number" min="0" max="16"></td>
+                        </tr>
+                        <tr>
+                            <td class="name">Maria do Socorro</td>
+                            <td class="inp nota1"><input type="number" min="0" max="10"></td>
+                            <td class="inp nota2"><input type="number" min="0" max="10"></td>
+                            <td class="inp exame"><input type="number" min="0" max="10"></td>
+                            <td class="inp media"><input type="number" min="0" max="10" readonly></td>
+                            <td class="inp faltas"><input type="number" min="0" max="16"></td>
+                        </tr>
+                        <tr>
+                            <td class="name">Pedro Santos</td>
+                            <td class="inp nota1"><input type="number" min="0" max="10"></td>
+                            <td class="inp nota2"><input type="number" min="0" max="10"></td>
+                            <td class="inp exame"><input type="number" min="0" max="10"></td>
+                            <td class="inp media"><input type="number" min="0" max="10" readonly></td>
+                            <td class="inp faltas"><input type="number" min="0" max="16"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+            <section id="buttons">
+                <button id="Salvar">Salvar</button>
+                <button id="Limpar">Limpar</button>
+            </section>
+        </main>
+        <footer></footer>
+    </div>
+</body>
+</html>
